@@ -1,0 +1,4 @@
+{
+ "jenkins-users": ["sarah"],
+ "bitbucket-users": ["john","sarah"]
+}

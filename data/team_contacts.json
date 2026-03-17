@@ -1,0 +1,17 @@
+{
+  "jenkins": {
+    "manager": "Ravi Kumar",
+    "email": "ravi@company.com",
+    "dg": "DevOps Engineering"
+  },
+  "bitbucket": {
+    "manager": "Anita Sharma",
+    "email": "anita@company.com",
+    "dg": "Developer Platform"
+  },
+  "crowd": {
+    "manager": "Suresh Nair",
+    "email": "suresh@company.com",
+    "dg": "Identity & Access Management"
+  }
+}

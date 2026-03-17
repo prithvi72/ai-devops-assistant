@@ -1,0 +1,4 @@
+[
+ { "username": "john", "department": "DevOps", "manager": "Ravi Kumar"},
+ { "username": "sarah", "department": "QA", "manager": "Anita Sharma"}
+]
