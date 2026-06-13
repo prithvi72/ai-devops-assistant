@@ -1,0 +1,14 @@
+{
+  "distribution_groups": {
+    "project-a-devs": {
+      "members": ["john.doe", "sarah.smith"],
+      "owner": "manager1@company.com",
+      "requires_approval": true
+    },
+    "project-a-alerts": {
+      "members": ["john.doe"],
+      "owner": "manager1@company.com",
+      "requires_approval": true
+    }
+  }
+}

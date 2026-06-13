@@ -1,0 +1,16 @@
+{
+  "regions": {
+    "NA": {
+      "tools_visible": ["Jenkins", "Bitbucket", "SonarQube", "Artifactory", "Confluence"],
+      "ldap_suffix": "na.corp.local"
+    },
+    "EMEA": {
+      "tools_visible": ["Jenkins", "Bitbucket", "SonarQube", "Confluence"],
+      "ldap_suffix": "emea.corp.local"
+    },
+    "APAC": {
+      "tools_visible": ["Jenkins", "Bitbucket", "Confluence"],
+      "ldap_suffix": "apac.corp.local"
+    }
+  }
+}

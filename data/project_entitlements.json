@@ -1,0 +1,16 @@
+{
+  "projects": {
+    "PROJECT-A": {
+      "required_tools": ["Jenkins", "Bitbucket", "SonarQube", "Artifactory"],
+      "required_dgs": ["project-a-devs", "project-a-alerts"],
+      "required_regions": ["NA", "EMEA"],
+      "default_crowd_groups": ["project-a-users", "jenkins-users", "bitbucket-users"]
+    },
+    "PROJECT-B": {
+      "required_tools": ["Jenkins", "Bitbucket", "Confluence"],
+      "required_dgs": ["project-b-team"],
+      "required_regions": ["APAC"],
+      "default_crowd_groups": ["project-b-users", "confluence-users"]
+    }
+  }
+}
